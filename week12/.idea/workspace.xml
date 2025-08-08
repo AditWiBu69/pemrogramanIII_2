@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="698864b8-2658-4824-8825-00518e622f8f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../week11/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/config/cors.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/config/middleware/auth.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/config/middleware/encoder.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/handler/auth_handler.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/handler/mahasiswa_handler.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/main.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/pkg/password/hasher.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week11/router/router.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week4/praktikum_714220038/config/database.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week4/praktikum_714220038/model/struct.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week4/praktikum_714220038/repository/praktikum.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week4/praktikum_714220038/test/mahasiswa_test.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/.gittignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/config/database.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/handler/mahasiswa_handler.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/model/struct.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/repository/praktikum.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../week5/test/mahasiswa_test.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/.idea/praktikum_week4.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/.idea/praktikum_week11.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/config/database.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/config/database.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/go.mod" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/go.mod" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/go.sum" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/go.sum" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/model/struct.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/model/struct.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/repository/praktikum.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/repository/praktikum.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week4/test/mahasiswa_test.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week11/test/mahasiswa_test.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/.env" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/config/cors.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/config/cors.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/go.mod" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/go.mod" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/go.sum" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/go.sum" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/DeleteMahasiswa.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/GetAllMahasiswa.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/GetMahasiswaByNPM.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/InsertMahasiswa.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/UpdateMahasiswa.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/handler/homepage.go" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/main.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/main.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../week5/route/router.go" beforeDir="false" afterPath="$PROJECT_DIR$/../week5/router/router.go" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Go File" />
+      </list>
+    </option>
+  </component>
+  <component name="GOROOT" url="file://C:/Program Files/Go" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;AditWiBu69&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/AditWiBu69/pemrogramanIII.git&quot;,
+    &quot;accountId&quot;: &quot;bbddcac2-92ee-4bf4-84a8-17e26c0892d7&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="30xLw4mY1ESBGqmL9WNAAH88E1r" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultGoTemplateProperty&quot;: &quot;Go File&quot;,
+    &quot;Go Test.TestGetAllMahasiswa in inibackend/test.executor&quot;: &quot;Run&quot;,
+    &quot;Go Test.TestInsertMahasiswa in inibackend/test.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.migrated.go.modules.settings&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.modules.go.list.on.any.changes.was.set&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;go.import.settings.migrated&quot;: &quot;true&quot;,
+    &quot;go.sdk.automatically.set&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/aditya firmansyah&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\PBO\pemrogramanIII\week5" />
+      <recent name="D:\PBO\pemrogramanIII\week5\test" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Go Test.TestGetAllMahasiswa in inibackend/test">
+    <configuration name="TestGetAllMahasiswa in inibackend/test" type="GoTestRunConfiguration" factoryName="Go Test" temporary="true" nameIsGenerated="true">
+      <module name="week5" />
+      <working_directory value="$PROJECT_DIR$/test" />
+      <root_directory value="$PROJECT_DIR$" />
+      <kind value="PACKAGE" />
+      <package value="inibackend/test" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$" />
+      <framework value="gotest" />
+      <pattern value="^\QTestGetAllMahasiswa\E$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="TestInsertMahasiswa in inibackend/test" type="GoTestRunConfiguration" factoryName="Go Test" temporary="true" nameIsGenerated="true">
+      <module name="week5" />
+      <working_directory value="$PROJECT_DIR$/test" />
+      <root_directory value="$PROJECT_DIR$" />
+      <kind value="PACKAGE" />
+      <package value="inibackend/test" />
+      <directory value="$PROJECT_DIR$" />
+      <filePath value="$PROJECT_DIR$" />
+      <framework value="gotest" />
+      <pattern value="^\QTestInsertMahasiswa\E$" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Go Test.TestGetAllMahasiswa in inibackend/test" />
+        <item itemvalue="Go Test.TestInsertMahasiswa in inibackend/test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-d297c17c1fbd-57c114c3cede-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-243.26053.20" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-GO-243.26053.20" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VgoProject">
+    <settings-migrated>true</settings-migrated>
+  </component>
+</project>

@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"inibackend/config"
-	"inibackend/router\"
+	"inibackend/router"
 	"log"
 	"os"
 	"strings"

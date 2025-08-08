@@ -1,0 +1,160 @@
+basePath: /api
+definitions:
+  model.Alamat:
+    properties:
+      jalan:
+        type: string
+      kelurahan:
+        type: string
+      kota:
+        type: string
+    type: object
+  model.Mahasiswa:
+    properties:
+      _id:
+        type: string
+      alamat:
+        $ref: '#/definitions/model.Alamat'
+      fakultas:
+        type: string
+      mata_kuliah:
+        items:
+          $ref: '#/definitions/model.MataKuliah'
+        type: array
+      minat:
+        items:
+          type: string
+        type: array
+      nama:
+        type: string
+      npm: {}
+      prodi:
+        type: string
+    type: object
+  model.MataKuliah:
+    properties:
+      kode:
+        type: string
+      nama:
+        type: string
+      nilai:
+        type: integer
+    type: object
+host: localhost:8088
+info:
+  contact:
+    email: indra@ulbi.ac.id
+    name: API Support
+    url: https://github.com/indrariksa
+  description: Dokumentasi API menggunakan Fiber + Swagger
+  title: TES SWAGGER PEMROGRAMAN III
+  version: "1.0"
+paths:
+  /mahasiswa:
+    get:
+      consumes:
+      - application/json
+      description: Mengambil semua data mahasiswa dari database
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            items:
+              $ref: '#/definitions/model.Mahasiswa'
+            type: array
+      summary: Ambil semua data mahasiswa
+      tags:
+      - Mahasiswa
+    post:
+      consumes:
+      - application/json
+      description: Menambahkan data mahasiswa baru ke database
+      parameters:
+      - description: Data Mahasiswa
+        in: body
+        name: mahasiswa
+        required: true
+        schema:
+          $ref: '#/definitions/model.Mahasiswa'
+      produces:
+      - application/json
+      responses:
+        "201":
+          description: Created
+          schema:
+            $ref: '#/definitions/model.Mahasiswa'
+      summary: Tambah data mahasiswa baru
+      tags:
+      - Mahasiswa
+  /mahasiswa/{npm}:
+    delete:
+      consumes:
+      - application/json
+      description: Menghapus data mahasiswa berdasarkan NPM
+      parameters:
+      - description: Nomor Pokok Mahasiswa
+        in: path
+        name: npm
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: success
+          schema:
+            type: string
+      summary: Hapus data mahasiswa
+      tags:
+      - Mahasiswa
+    get:
+      consumes:
+      - application/json
+      description: Mengambil data mahasiswa dari database menggunakan NPM
+      parameters:
+      - description: Nomor Pokok Mahasiswa
+        in: path
+        name: npm
+        required: true
+        type: integer
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/model.Mahasiswa'
+      summary: Ambil data mahasiswa berdasarkan NPM
+      tags:
+      - Mahasiswa
+    put:
+      consumes:
+      - application/json
+      description: Memperbarui data mahasiswa berdasarkan NPM
+      parameters:
+      - description: Nomor Pokok Mahasiswa
+        in: path
+        name: npm
+        required: true
+        type: integer
+      - description: Data Mahasiswa
+        in: body
+        name: mahasiswa
+        required: true
+        schema:
+          $ref: '#/definitions/model.Mahasiswa'
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/model.Mahasiswa'
+      summary: Perbarui data mahasiswa
+      tags:
+      - Mahasiswa
+schemes:
+- http
+swagger: "2.0"
